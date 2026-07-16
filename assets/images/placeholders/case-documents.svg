@@ -1,0 +1,9 @@
+<svg width="520" height="300" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Место для фотографии папок с документами</title>
+  <rect width="520" height="300" rx="20" fill="#FAF7F3"/>
+  <rect x="30" y="42" width="184" height="214" rx="14" fill="#F0DFD4" stroke="#8A3B2E" stroke-opacity=".28"/>
+  <rect x="166" y="64" width="184" height="192" rx="14" fill="#FFF" stroke="#8A3B2E" stroke-opacity=".28"/>
+  <rect x="304" y="86" width="166" height="170" rx="14" fill="#F4ECE0" stroke="#8A3B2E" stroke-opacity=".28"/>
+  <path d="M72 104h96M72 136h86M208 126h96M208 158h74M344 150h78M344 182h56" stroke="#8A3B2E" stroke-width="7" stroke-linecap="round" opacity=".58"/>
+  <text x="260" y="272" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500" fill="#8A3B2E">ФОТО · ПАПКИ С ДОКУМЕНТАМИ</text>
+</svg>

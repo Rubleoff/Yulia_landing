@@ -1,0 +1,8 @@
+<svg width="520" height="300" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Место для фотографии военного билета</title>
+  <rect width="520" height="300" rx="20" fill="#FAF7F3"/>
+  <rect x="136" y="52" width="248" height="178" rx="18" fill="#F0DFD4" stroke="#8A3B2E" stroke-opacity=".32"/>
+  <path d="M194 104h132M194 138h132M194 172h84" stroke="#8A3B2E" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+  <circle cx="160" cy="106" r="20" fill="#FAF7F3" stroke="#8A3B2E" stroke-opacity=".45" stroke-width="6"/>
+  <text x="260" y="262" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500" fill="#8A3B2E">ФОТО · ВОЕННЫЙ БИЛЕТ</text>
+</svg>

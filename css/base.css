@@ -1,0 +1,162 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+body.is-nav-open {
+  overflow: hidden;
+}
+
+img,
+svg {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+em {
+  color: var(--color-accent);
+  font-style: italic;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(138, 59, 46, 0.42);
+  outline-offset: 4px;
+}
+
+.page {
+  width: min(100%, var(--container-width));
+  margin-inline: auto;
+  overflow: clip;
+  background: var(--color-surface);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
+.section {
+  padding-block: var(--section-padding);
+}
+
+.section--warm {
+  background: var(--color-band);
+}
+
+.section--surface {
+  background: var(--color-surface);
+}
+
+.section--dark {
+  background: var(--color-dark);
+  color: var(--color-light);
+}
+
+.section-kicker {
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.section-title {
+  max-width: 790px;
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4.3vw, 54px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.section-title--compact {
+  font-size: clamp(26px, 3.4vw, 42px);
+  line-height: 1.2;
+}
+
+.section-lead {
+  max-width: 680px;
+  color: var(--color-text-muted);
+  font-size: clamp(15px, 1.25vw, 17px);
+  line-height: 1.7;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

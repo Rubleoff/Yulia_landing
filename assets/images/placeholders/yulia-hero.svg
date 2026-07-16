@@ -1,0 +1,10 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Место для портретной фотографии Юлии Гусевой</title>
+  <desc id="desc">Аккуратная декоративная заглушка в цветах лендинга.</desc>
+  <rect width="720" height="900" rx="28" fill="#FAF7F3"/>
+  <rect x="28" y="28" width="664" height="844" rx="22" fill="#F4ECE0" stroke="#8A3B2E" stroke-opacity=".26" stroke-dasharray="10 12"/>
+  <circle cx="360" cy="328" r="114" fill="#F0DFD4"/>
+  <path d="M244 634c20-94 83-144 116-144s96 50 116 144" stroke="#8A3B2E" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="360" cy="312" r="78" stroke="#8A3B2E" stroke-width="18"/>
+  <text x="360" y="728" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="500" fill="#8A3B2E">ФОТО ЮЛИИ · ПОРТРЕТ</text>
+</svg>

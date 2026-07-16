@@ -1,0 +1,8 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Место для аттестата</title>
+  <rect width="320" height="220" rx="18" fill="#FAF7F3"/>
+  <rect x="18" y="18" width="284" height="184" rx="12" fill="#fff" stroke="#8A3B2E" stroke-opacity=".28" stroke-dasharray="7 9"/>
+  <circle cx="245" cy="72" r="28" fill="#F0DFD4" stroke="#8A3B2E" stroke-opacity=".45" stroke-width="6"/>
+  <path d="M70 82h126M70 116h168M70 150h114" stroke="#8A3B2E" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <text x="160" y="188" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#8A3B2E">ФОТО · АТТЕСТАТ</text>
+</svg>

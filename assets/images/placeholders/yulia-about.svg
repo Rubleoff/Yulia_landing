@@ -1,0 +1,10 @@
+<svg width="620" height="744" viewBox="0 0 620 744" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Место для рабочей фотографии Юлии Гусевой</title>
+  <desc id="desc">Заглушка для фотографии в разделе обо мне.</desc>
+  <rect width="620" height="744" rx="24" fill="#FAF7F3"/>
+  <rect x="24" y="24" width="572" height="696" rx="20" fill="#F4ECE0" stroke="#8A3B2E" stroke-opacity=".26" stroke-dasharray="9 11"/>
+  <rect x="154" y="176" width="312" height="220" rx="20" fill="#F0DFD4"/>
+  <path d="M204 292h212M204 336h162M204 248h212" stroke="#8A3B2E" stroke-width="14" stroke-linecap="round" opacity=".82"/>
+  <path d="M214 472h192M214 516h142" stroke="#8A3B2E" stroke-width="12" stroke-linecap="round" opacity=".54"/>
+  <text x="310" y="630" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="500" fill="#8A3B2E">ФОТО ЮЛИИ · РАБОЧЕЕ</text>
+</svg>
